@@ -1,0 +1,29 @@
+{
+  "id": "root",
+  "title": "Frontend Development",
+  "summary": "Core frontend concepts",
+  "description": "Everything related to frontend engineering",
+  "children": [
+    {
+      "id": "html",
+      "title": "HTML",
+      "summary": "Structure of web",
+      "description": "Markup language for web pages",
+      "children": []
+    },
+    {
+      "id": "css",
+      "title": "CSS",
+      "summary": "Styling",
+      "description": "Design, layout, and responsiveness",
+      "children": []
+    },
+    {
+      "id": "js",
+      "title": "JavaScript",
+      "summary": "Logic",
+      "description": "Interactivity and behavior",
+      "children": []
+    }
+  ]
+}
